@@ -2,7 +2,7 @@ const S = window.SITE, P = window.PRODUCTS;
 const $ = (q, r = document) => r.querySelector(q);
 const wa = t => `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(t)}`;
 const ext = a => { a.target = "_blank"; a.rel = "noopener"; };
-document.querySelectorAll("[data-wa]").forEach(a => { a.href = wa("Hello VIRK TECH, I would like to know more."); ext(a); });
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = wa("Hello M Zaman Virk (VIRK TECH), I would like to know more."); ext(a); });
 document.querySelectorAll("[data-ig]").forEach(a => { a.href = "https://instagram.com/" + S.instagram; ext(a); });
 document.querySelectorAll("[data-yt]").forEach(a => { a.href = "https://youtube.com/@" + S.youtube; ext(a); });
 [["logo", S.logo], ["portrait", S.portrait]].forEach(([id, src]) => {
@@ -23,7 +23,7 @@ const SERVICES = [
   ["Digital business solutions", "Tell us the problem, we suggest the setup."]
 ];
 $("#svc").innerHTML = SERVICES.map(([t, d]) =>
-  `<a class="card" href="${wa("Hello VIRK TECH, I am interested in: " + t)}" target="_blank" rel="noopener"><h3>${t}</h3><p>${d}</p><span class="more">Ask on WhatsApp</span></a>`).join("");
+  `<a class="card" href="${wa("Hello M Zaman Virk (VIRK TECH), I am interested in: " + t)}" target="_blank" rel="noopener"><h3>${t}</h3><p>${d}</p><span class="more">Ask on WhatsApp</span></a>`).join("");
 
 let shown = [];
 let cat = "All", q = "";
@@ -39,7 +39,7 @@ function draw() {
       ${p.demo ? `<small class="note">${esc(p.note || "View-only demo. Code is delivered after purchase.")}</small>` : ""}
       <b class="price">${p.price ? esc(p.price) : "Price on WhatsApp"}</b>
       <div class="row">${p.demo ? `<button class="btn" data-demo="${i}">View demo</button>` : ""}
-      <a class="btn red" href="${wa("Hello VIRK TECH, I am interested in: " + p.title)}" target="_blank" rel="noopener">${esc(p.cta || "Buy on WhatsApp")}</a></div>
+      <a class="btn red" href="${wa("Hello M Zaman Virk (VIRK TECH), I am interested in: " + p.title)}" target="_blank" rel="noopener">${esc(p.cta || "Buy on WhatsApp")}</a></div>
     </article>`).join("") : `<p class="lead">No products match. Try another word or category.</p>`;
 }
 $("#chips").onclick = e => {
@@ -57,7 +57,7 @@ $("#grid").onclick = e => {
   const b = e.target.closest("[data-demo]"); if (!b) return;
   const p = shown[+b.dataset.demo];
   $("#mt").textContent = p.title;
-  $("#mbuy").href = wa(p.cta ? "Hello VIRK TECH, I am interested in: " + p.title : "Hello VIRK TECH, I want to buy the code for: " + p.title);
+  $("#mbuy").href = wa(p.cta ? "Hello M Zaman Virk (VIRK TECH), I am interested in: " + p.title : "Hello M Zaman Virk (VIRK TECH), I want to buy the code for: " + p.title);
   $("#mbuy").textContent = p.cta || "Buy this code";
   $("#mn").textContent = p.note || "View-only demo. Code is delivered after purchase.";
   const ex = /^https?:/.test(p.demo); $("#mopen").hidden = !ex; if (ex) { $("#mopen").href = p.demo; }

@@ -1,6 +1,7 @@
 // Edit contact details and image paths here. Nothing else needs to change.
 window.SITE = {
-  brand: "VIRK TECH",
+  brand: "M Zaman Virk",
+  company: "VIRK TECH",
   whatsapp: "923706017412",
   instagram: "mzamanvirk256",
   youtube: "VIRKTECH412",
